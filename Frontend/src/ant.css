@@ -1,0 +1,579 @@
+:root {
+  --LightOrange :#FD683E;
+  --LightGrey : #F5F5F5;
+  --ExtraLightGrey:#718096;
+  --sideGradient: linear-gradient(180deg, #f62, #dedb3333 439.02%);
+  --background: #FFFFFF;
+  --NavbarShadow: 2px 4px 4px 0px #00000040;
+  --textA: #6A6A6A;
+  --BorderGreen:#50a84c;
+  --activeBG: #e1f0e0;
+  --active: #50a84c;
+  --background: #f5f5f5;
+  --activeStroke: #b1aeae;
+  --gray5: #2e3138;
+  --gray4:#666;
+  --pinkShade: #DB687A;
+  --orange: #FF6622;
+  --danger: #FF0000;
+  --purple: #B165FF;
+  --gray: #7f7c7c;
+  --gray2: #f4f4f6;
+  --background2: #fff;
+  --gray3: #878e9b;
+  --font-weight-medium: 500;
+  --formBorder: #F4F5F8;
+  --tableHead: #EBEDFC;
+  --Grey15:#f4f5f8;
+  --Grey6:#635d5d;
+}
+
+.ant-input-affix-wrapper {
+    width: 296px !important;
+    padding: 18px !important;
+    border: none !important;
+    background: var(--LightGrey) !important;
+}
+
+.input-abc.ant-input-affix-wrapper {
+    width: 330px !important;
+    padding: 14px !important;
+    /* border: none !important; */
+    background: var(--LightGrey) !important;
+    border-radius: 13px !important;
+}
+
+.input-abc .ant-input:placeholder-shown {
+    font-size: 12px !important;
+    font-weight: 450 !important;
+}
+
+.input-abc .ant-input {
+    font-size: 13px !important;
+    font-weight: 450 !important;
+}
+
+.ant-input-affix-wrapper:focus{
+    border: black !important;
+}
+
+.ant-btn-variant-solid {
+    color: #fff;
+    width: 296px !important;
+    padding: 24px !important;
+    border-radius: 10px !important;
+    border: var(--LightOrange) !important;
+    background: var(--LightOrange) !important;
+}
+
+.draw.ant-btn-variant-solid{
+    color: #fff;
+    width: 45px !important;
+    padding: 17px !important;
+    font-weight: bold !important;
+    border-radius: 3px !important;
+    border: var(--LightOrange) !important;
+    background: var(--LightOrange) !important;
+}
+
+.ant-dropdown .ant-dropdown-menu {
+  padding: 20px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 5px !important;
+}
+
+.ant-switch.ant-switch-checked {
+    background:var(--LightOrange);
+}
+
+.ant-switch.ant-switch-checked:hover:not(.ant-switch-disabled) {
+    background: var(--LightOrange);
+}
+
+.profileMenu.ant-dropdown-menu {
+    background: linear-gradient(#f6f6f6, #fff 50% 100%);
+    border-radius: 5px;
+    box-shadow: 0 2px 4px #0000000d, 0 8px 16px #00000014;
+}
+
+.profileMenu.ant-dropdown-menu .child {
+    font-family: poppins-regular;
+    font-size: 15px;
+    color: var(--gray5) !important;
+}
+
+.ant-dropdown .ant-dropdown-menu .ant-dropdown-menu-item-group-title {
+    padding: 7px 4px !important;
+    color: rgba(0, 0, 0, 0.45);
+    transition: all 0.2s;
+}
+
+.ant-dropdown .ant-dropdown-menu {
+    padding: 20px !important;
+    width: 370px !important;
+}
+
+.ant-dropdown .ant-dropdown-menu .ant-dropdown-menu-item{
+  padding: 2px 8px !important;
+}
+
+.ant-dropdown .sidebarDropdown.ant-dropdown-menu {
+    padding: 25px !important;
+    width: 260px !important;
+}
+
+.ant-dropdown-menu-item-active {
+    background-color: transparent !important;
+}
+
+.MerchantEdit .ant-select-selector {
+  padding: 10px 20px !important;
+}
+
+.MerchantEdit .ant-input{
+  font-size: 12px !important;
+}
+
+.MerchantEdit .ant-form-item-row {
+  width: 100%;
+  padding-left: 10px !important;
+  padding-right: 25px !important;
+  background: var(--formBorder) !important;
+  height: 41px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.MerchantEdit .ant-form-item {
+  height: 41px;
+  background-color: #FFFFFF !important;
+  display: flex;
+  align-items: center;
+}
+
+.MerchantEdit .ant-form-item-label {
+  max-width: 1200px;
+}
+
+.MerchantEdit .ant-picker {
+  background: transparent;
+  border: none;
+}
+
+.MerchantEdit .ant-picker-suffix {
+  display: none;
+}
+
+.contentABC .MerchantEdit .ant-input-outlined {
+  border: none !important;
+  color: var(--orange) !important;
+  background: var(--formBorder) !important;
+}
+
+.ant-btn-color-primary span {
+  color: white !important;
+}
+
+.ant-select-outlined:not(.ant-select-customize-input) .ant-select-selector {
+    border: none !important;
+    background: transparent !important;
+    color: var(--orange);
+    font-weight: bolder !important;
+    padding: 11px !important;
+}
+
+.ant-form-item .ant-form-item-label >label {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    width: 320px !important;
+    height: 32px !important; 
+    color: #9A9A9A !important;
+    font-size: 14px;
+}
+
+.ant-input-outlined:focus{
+    border-color: none !important;
+    box-shadow: none !important;
+    outline: 0;
+    background-color: #ffffff;
+}
+
+.ant-form-item .inputMerchant.ant-form-item-control-input {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 32px !important;
+    width: 400px !important;
+}
+
+.ant-btn-variant-solid {
+    color: #fff;
+    width: 81px !important;
+    padding: 14px !important;
+    border-radius: 10px !important;
+    border: var(--LightOrange) !important;
+    background: var(--LightOrange) !important;
+}
+.btn-sgin.ant-btn-variant-solid {
+    color: #fff;
+    width: 320px !important;
+    padding: 22px !important;
+    border-radius: 10px !important;
+    border: var(--LightOrange) !important;
+    background: var(--LightOrange) !important;
+}
+
+
+/* Product List Table */
+.ant-table-wrapper .ant-table-thead >tr>th {
+    position: relative;
+    color: rgba(0, 0, 0, 0.88);
+    font-weight: 500;
+    text-align: center !important;
+    background: var(--tableHead) !important;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background 0.2s ease;
+    padding: 10px !important;
+    border-radius: 0px !important;
+    font-size: 12px !important;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.statement-table.ant-table-wrapper .ant-table-thead >tr>th {
+    position: relative;
+    color: #9D9B9B !important;
+    font-weight: 500;
+    text-align: start !important;
+    background: #F4F4F4 !important;
+    border-bottom: 1px solid #f0f0f0;
+    border-left: 1px solid #f0f0f0 !important;
+    transition: background 0.2s ease;
+    padding: 10px 17px !important;
+    border-top-left-radius: 6px !important;
+    border-top-right-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+    border-bottom-left-radius: 0px !important;
+    font-size: 12px !important;
+    margin-left: 10px !important;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.statement-table.ant-table-wrapper table{
+    border-left: 1px solid #F4F4F4 !important;
+    border-bottom: 1px solid #F4F4F4  !important;
+    border-top: none !important;
+    border-right: none !important;
+}
+
+.statement-table.ant-table-wrapper .ant-table-cell {
+    padding: 12px 12px !important;
+}
+
+.page .ant-pagination{
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+
+.ant-table-wrapper .ant-table-thead >tr>th:not(:last-child):not(.ant-table-selection-column):not(.ant-table-row-expand-icon-cell):not([colspan])::before{
+    width: 0px !important;
+}
+
+.ant-table-wrapper .ant-table-tbody >tr >td {
+    transition: background 0.2s, border-color 0.2s;
+    border-bottom: 1px solid #f0f0f0;
+    padding: 20px ;
+}
+
+.ant-table {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 13px !important;
+  font-weight: var(--font-weight-normal) !important;
+}
+
+.ant-table-wrapper .ant-table-pagination-right {
+    justify-content: center !important;
+}
+
+.ant-pagination .ant-pagination-item-active {
+    font-weight: 600;
+    background-color: #ffffff !important;
+    border-color: none;
+    border: none;
+    cursor: pointer !important;
+}
+
+.ant-pagination .ant-pagination-item-active:hover{
+  border-color: none !important;
+}
+
+.tableFilters .labelStyle {
+  color: var(--formLabel);
+  font-size: 12px;
+  width: 110px;
+}
+
+
+.custom-form-label .ant-form-item-label>label {
+  background: transparent !important;
+  padding: 0px !important;
+}
+
+.custom-form-label .ant-form-item-label>label>span {
+  background: transparent !important;
+  color: var(--gray6) !important;
+  padding: 0px !important;
+  width: auto !important;
+  font-size: 16px !important;
+  font-family: "Poppins-Regular";
+  text-transform: none !important;
+}
+
+.input-custom {
+  padding: 24px 20px !important;
+  border: 1px solid #EAEAEA !important;
+}
+
+.addProduct span {
+  color: white;
+  font-family: "Poppins-Medium";
+  font-size: 15px;
+}
+
+.addProductCancel {
+  border: 1px solid var(--primary);
+}
+
+.addProductCancel span {
+  color: var(--primary) !important;
+  font-family: "Poppins-Medium";
+  font-size: 15px;
+}
+
+.ant-tabs .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+    color: var(--LightOrange) !important;
+    text-shadow: 0 0 0.25px currentcolor;
+    font-size: 14px !important;
+    font-weight: 400;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.ant-tabs-tab-btn{
+  color: #AAAAAA;
+  font-size: 14px !important;
+  font-weight: 400;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.filter-input.ant-input {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+}
+
+.ant-select-single .ant-select-selector{
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    color: #171717;
+}
+
+.ant-tabs-top >.ant-tabs-nav::before {
+    position: absolute;
+    right: 0;
+    left: 0;
+    border-bottom: none !important;
+    content: '';
+}
+
+.custom-form-label .ant-form-item-label>label>span {
+    background: transparent !important;  
+    color: var(--Grey6) !important;
+    padding: 0px !important;
+    width: auto !important;
+    font-size: 14px !important;
+    font-family: "Poppins";
+    text-transform: none !important;
+    font-weight: 400;
+}
+
+.custom-form-label.ant-form-item .ant-form-item-label >label {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    width: 100% !important;
+    height: 32px !important;
+    color: #9A9A9A !important;
+    font-size: 14px;
+    background: transparent !important;
+    color: var(--Grey6) !important;
+}
+
+.ant-select.ant-select-in-form-item {
+    width: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.custom-form-selector .ant-select-outlined:not(.ant-select-customize-input) .ant-select-selector {
+    border: none !important;
+    border: 1px solid #EAEAEA !important;
+    background-color: #F5F5F5 !important;
+    color: var(--orange);
+    font-weight: bolder !important;
+    padding: 11px !important;
+    height: 50px !important;
+    margin-top: 9px !important;
+}
+
+.custom-form-selector.ant-form-item .ant-form-item-label >label {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    width: 181px !important;
+    height: 0px !important;
+    color: #9A9A9A !important;
+    font-size: 14px;
+}
+
+.ant-select .ant-select-selection-placeholder {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    flex: 1;
+    color: rgba(0, 0, 0, 0.25);
+    pointer-events: none;
+    font-weight: 500 !important;
+}
+
+.axb .ant-divider-horizontal {
+    display: flex;
+    clear: both;
+    width: 100% !important;
+    min-width: 100% !important;
+    margin: 11px 0 !important;
+    background-color: #EBEBEB !important;
+}
+
+.ant-modal .ant-modal-content {
+    position: relative;
+    background-color: #ffffff;
+    background-clip: padding-box;
+    border: 0;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px 0 rgba(0, 0, 0, 0.08), 0 3px 6px -4px rgba(0, 0, 0, 0.12), 0 9px 28px 8px rgba(0, 0, 0, 0.05);
+    pointer-events: auto;
+    padding: 20px 24px;
+    width: 620px !important;
+}
+
+.ant-tabs .ant-tabs-tab+.ant-tabs-tab {
+    margin: 0px 0 0 18px !important;
+}
+
+.apexcharts-tooltip-title {
+  color: #000 !important; /* blue header */
+}
+
+.apexcharts-tooltip-text {
+  color: #8C8C8C !important;
+  font-family: "Poppins" !important;
+}
+
+.ant-tooltip .ant-tooltip-inner {
+    min-width: 18px !important;
+    min-height: 32px;
+    padding: 10px 20px !important;
+    font-weight: 400 !important;
+    color: #7F7C7C !important;
+    text-align: start;
+    text-decoration: none;
+    word-wrap: break-word;
+    font-size: 15px !important;
+    background-color: rgba(0, 0, 0, 0.85);
+    border-radius: 6px;
+    box-shadow: 0 6px 16px 0 rgba(0, 0, 0, 0.08), 0 3px 6px -4px rgba(0, 0, 0, 0.12), 0 9px 28px 8px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+    font-family: "Poppins",sans-serif !important;
+}
+
+.custom-confirm-modal .ant-modal-content {
+    width: 450px !important;
+    padding: 15px !important;
+}
+
+.custom-confirm-modal {
+  top: 290px !important;
+  left: 500px !important;
+}
+
+.ant-pagination.ant-pagination-item-active a {
+    color: white !important;
+    background: var(--orange)  !important;
+    font-weight: 500 !important;
+    font-size: 12px !important;
+    border-radius: 3px !important;
+}
+
+.ant-pagination .ant-pagination-item {
+    font-family:"Poppins",sans-serif !important;
+    background-color: #F4F5F8 !important;
+    border-radius: 3px !important;
+    font-size: 12px !important;
+    padding: 0px 0px 0px 0px !important;
+}
+
+.ant-pagination .ant-pagination-item a:hover{
+  background: var(--orange)  !important; 
+  color: white !important;
+}
+
+.ant-tabs-ink-bar {
+  background: var(--LightOrange) !important ;
+}
+
+.ant-tabs .ant-tabs-tab-btn:active{
+  color: var(--orange) !important;
+}
+
+.divider .ant-divider-horizontal {
+    display: flex;
+    clear: both;
+    width: 100%  !important ;
+    min-width: 100% !important;
+    margin-bottom: 20px !important;
+    margin-top: -18px !important;
+}
+
+.ant-drawer-content-wrapper{
+  width: 300px !important;
+  border: transparent !important;
+  border-top-right-radius:60px !important;
+}
+.ant-drawer-content{
+  width: 300px !important;
+  border: transparent !important;
+  border-top-right-radius:60px !important;
+}
+
+.ant-drawer .ant-drawer-header{
+  position: absolute !important;
+  right: 0px !important;
+  top:   10px !important;
+}
+
+.ant-drawer .ant-drawer-close{
+  width: 5px !important;
+  font-size: 20px !important;
+  color: white !important;
+  font-weight: bolder !important;
+  height: 20px !important;
+}
+
+.ant-drawer .ant-drawer-body {
+    padding: 0px !important;
+}
